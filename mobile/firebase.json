@@ -1,0 +1,10 @@
+{
+  "react-native": {
+    "databaseURL": "https://matchsphere-default-rtdb.firebaseio.com",
+    "storageBucket": "matchsphere.appspot.com",
+    "apiKey": "AIzaSyD1234567890",
+    "authDomain": "matchsphere.firebaseapp.com",
+    "projectId": "matchsphere",
+    "messagingSenderId": "1234567890"
+  }
+}
